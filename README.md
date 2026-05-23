@@ -43,6 +43,6 @@ Open the project folder in VS Code or any code editor.
 
 ### 3. Run the project
 
-Open `index.html` in your browser or Live Server in VS code
+Open `index.html` in your browser or using Live Server in VS code
 
 
